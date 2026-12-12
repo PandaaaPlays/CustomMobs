@@ -78,7 +78,7 @@ public class NMS {
                         if (dist <= 13.0D && attackCooldown == 0) {
                             if (target.getBukkitEntity() instanceof org.bukkit.entity.LivingEntity bent) {
                                 bent.damage(1.0, entity);
-                                mob.swing(InteractionHand.MAIN_HAND);
+                                mob.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT);
                             }
                             attackCooldown = 20;
                         }

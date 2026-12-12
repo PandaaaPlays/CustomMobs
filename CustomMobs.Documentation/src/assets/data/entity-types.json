@@ -291,6 +291,11 @@
   "BREEZE": [
     "Special"
   ],
+  "FROSTBITE": [
+    "Ageable",
+    "Special",
+    "Zombie"
+  ],
   "COD": [
     "Special"
   ],
